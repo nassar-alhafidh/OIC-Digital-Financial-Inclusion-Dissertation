@@ -1,0 +1,161 @@
+﻿ISO,Country,indicator,zero_years,study_min,study_max,old_available,later_available
+AFG,Afghanistan,Mobile_Accounts_per_1k,0,1.19,2.76,5,5
+AFG,Afghanistan,Mobile_Agents_per_100k,0,7.96,10.71,5,5
+AFG,Afghanistan,Mobile_Transactions_per_1k,0,57.01,479.77,5,5
+AFG,Afghanistan,Value_of_Transactions_GDP,0,0.17,1.24,5,5
+ALB,Albania,Mobile_Accounts_per_1k,0,2.5,119.5,8,9
+ALB,Albania,Mobile_Agents_per_100k,0,9.21,1592.15,9,10
+ALB,Albania,Mobile_Transactions_per_1k,0,28.96,6544.93,9,10
+ALB,Albania,Value_of_Transactions_GDP,0,0.01,3.87,9,10
+ARE,United Arab Emirates,Mobile_Accounts_per_1k,10,0,0,0,0
+ARE,United Arab Emirates,Mobile_Agents_per_100k,10,0,0,0,0
+ARE,United Arab Emirates,Mobile_Transactions_per_1k,10,0,0,0,0
+ARE,United Arab Emirates,Value_of_Transactions_GDP,10,0,0,0,0
+BEN,Benin,Mobile_Accounts_per_1k,0,61.26,1361.4,9,10
+BEN,Benin,Mobile_Agents_per_100k,0,163.12,5631.46,9,10
+BEN,Benin,Mobile_Transactions_per_1k,0,2279.07,301469.28,9,10
+BEN,Benin,Value_of_Transactions_GDP,0,3.05,93.43,9,10
+BFA,Burkina Faso,Mobile_Accounts_per_1k,0,72.25,1038.44,9,4
+BFA,Burkina Faso,Mobile_Agents_per_100k,0,119.91,1170.41,8,4
+BFA,Burkina Faso,Mobile_Transactions_per_1k,0,5260.77,218198.83,9,4
+BFA,Burkina Faso,Value_of_Transactions_GDP,0,17.51,136.44,9,4
+BGD,Bangladesh,Mobile_Accounts_per_1k,0,116.64,711.23,9,10
+BGD,Bangladesh,Mobile_Agents_per_100k,0,523.19,1463.28,9,10
+BGD,Bangladesh,Mobile_Transactions_per_1k,0,11297.43,58326.73,9,10
+BGD,Bangladesh,Value_of_Transactions_GDP,0,9.4,34.73,9,10
+BHR,Bahrain,Mobile_Accounts_per_1k,10,0,0,0,5
+BHR,Bahrain,Mobile_Agents_per_100k,10,0,0,0,5
+BHR,Bahrain,Mobile_Transactions_per_1k,0,5884.34,21998.75,2,5
+BHR,Bahrain,Value_of_Transactions_GDP,0,2.26,6.87,2,5
+CIV,Cote d'Ivoire,Mobile_Accounts_per_1k,0,289.93,1396.58,8,10
+CIV,Cote d'Ivoire,Mobile_Agents_per_100k,0,231.93,2364.16,8,10
+CIV,Cote d'Ivoire,Mobile_Transactions_per_1k,0,15937.28,135008.53,8,10
+CIV,Cote d'Ivoire,Value_of_Transactions_GDP,0,14.07,98.87,8,0
+CMR,Cameroon,Mobile_Accounts_per_1k,0,108.65,562.36,6,6
+CMR,Cameroon,Mobile_Agents_per_100k,0,196.64,1348.93,6,6
+CMR,Cameroon,Mobile_Transactions_per_1k,0,1470.53,71069.21,6,6
+CMR,Cameroon,Value_of_Transactions_GDP,0,1.11,53.41,6,6
+COM,Comoros,Mobile_Accounts_per_1k,0,140.53,298.05,4,5
+COM,Comoros,Mobile_Agents_per_100k,10,0,0,0,5
+COM,Comoros,Mobile_Transactions_per_1k,0,532.92,10154.37,4,5
+COM,Comoros,Value_of_Transactions_GDP,10,0,0,0,5
+DJI,Djibouti,Mobile_Accounts_per_1k,10,0,0,0,0
+DJI,Djibouti,Mobile_Agents_per_100k,10,0,0,0,0
+DJI,Djibouti,Mobile_Transactions_per_1k,10,0,0,0,0
+DJI,Djibouti,Value_of_Transactions_GDP,10,0,0,0,0
+DZA,Algeria,Mobile_Accounts_per_1k,10,0,0,0,0
+DZA,Algeria,Mobile_Agents_per_100k,10,0,0,0,0
+DZA,Algeria,Mobile_Transactions_per_1k,10,0,0,0,0
+DZA,Algeria,Value_of_Transactions_GDP,10,0,0,0,0
+EGY,Egypt,Mobile_Accounts_per_1k,0,17.31,277.35,5,6
+EGY,Egypt,Mobile_Agents_per_100k,0,530.42,1236.61,5,6
+EGY,Egypt,Mobile_Transactions_per_1k,0,178.87,26173.97,8,9
+EGY,Egypt,Value_of_Transactions_GDP,0,0.08,19.44,8,9
+GIN,Guinea,Mobile_Accounts_per_1k,0,28.5,539.96,9,10
+GIN,Guinea,Mobile_Agents_per_100k,0,63.04,2733.03,9,10
+GIN,Guinea,Mobile_Transactions_per_1k,0,1002.06,158764.51,9,10
+GIN,Guinea,Value_of_Transactions_GDP,0,1.28,106.89,9,10
+GMB,Gambia,Mobile_Accounts_per_1k,0,7.37,438.27,5,6
+GMB,Gambia,Mobile_Agents_per_100k,0,95.01,338.42,5,6
+GMB,Gambia,Mobile_Transactions_per_1k,0,13.25,93398.56,5,6
+GMB,Gambia,Value_of_Transactions_GDP,0,0.05,1.25,5,6
+GNB,Guinea-Bissau,Mobile_Accounts_per_1k,0,18.24,2432.08,9,10
+GNB,Guinea-Bissau,Mobile_Agents_per_100k,0,31.05,2769.57,9,10
+GNB,Guinea-Bissau,Mobile_Transactions_per_1k,0,257.3,62000.96,9,10
+GNB,Guinea-Bissau,Value_of_Transactions_GDP,0,0.07,52.04,9,10
+GUY,Guyana,Mobile_Accounts_per_1k,0,5.18,34.15,7,7
+GUY,Guyana,Mobile_Agents_per_100k,0,26.65,542.69,8,10
+GUY,Guyana,Mobile_Transactions_per_1k,0,907,10145.42,7,10
+GUY,Guyana,Value_of_Transactions_GDP,0,0.18,3.39,7,10
+IDN,Indonesia,Mobile_Accounts_per_1k,10,0,0,0,0
+IDN,Indonesia,Mobile_Agents_per_100k,10,0,0,0,0
+IDN,Indonesia,Mobile_Transactions_per_1k,0,2801.1,48584.4,9,10
+IDN,Indonesia,Value_of_Transactions_GDP,0,0.05,2.7,9,10
+IRQ,Iraq,Mobile_Accounts_per_1k,0,2.17,14.43,5,5
+IRQ,Iraq,Mobile_Agents_per_100k,0,3.18,50.77,7,7
+IRQ,Iraq,Mobile_Transactions_per_1k,0,1.17,654.2,6,6
+IRQ,Iraq,Value_of_Transactions_GDP,0,0.52,142.69,5,6
+JOR,Jordan,Mobile_Accounts_per_1k,0,0.01,8.35,3,3
+JOR,Jordan,Mobile_Agents_per_100k,0,0.79,81.18,8,10
+JOR,Jordan,Mobile_Transactions_per_1k,0,0.14,7090.07,9,10
+JOR,Jordan,Value_of_Transactions_GDP,2,0,13.8,9,10
+LBY,Libya,Mobile_Accounts_per_1k,0,0.09,18.11,6,6
+LBY,Libya,Mobile_Agents_per_100k,0,0.81,50.98,6,6
+LBY,Libya,Mobile_Transactions_per_1k,0,0.42,346.53,6,6
+LBY,Libya,Value_of_Transactions_GDP,10,0,0,6,0
+MAR,Morocco,Mobile_Accounts_per_1k,10,0,0,0,0
+MAR,Morocco,Mobile_Agents_per_100k,10,0,0,0,0
+MAR,Morocco,Mobile_Transactions_per_1k,0,53.4,694.71,4,5
+MAR,Morocco,Value_of_Transactions_GDP,0,0.04,0.25,4,5
+MDV,Maldives,Mobile_Accounts_per_1k,0,10.89,62.06,6,7
+MDV,Maldives,Mobile_Agents_per_100k,0,104.97,220.79,6,7
+MDV,Maldives,Mobile_Transactions_per_1k,0,268.62,4178.52,6,7
+MDV,Maldives,Value_of_Transactions_GDP,0,0.04,0.42,6,7
+MLI,Mali,Mobile_Accounts_per_1k,0,201.11,442.08,9,10
+MLI,Mali,Mobile_Agents_per_100k,0,353.03,2036.39,9,10
+MLI,Mali,Mobile_Transactions_per_1k,0,13924.37,96473.14,9,10
+MLI,Mali,Value_of_Transactions_GDP,0,21.18,136.07,9,10
+MOZ,Mozambique,Mobile_Accounts_per_1k,10,0,0,0,0
+MOZ,Mozambique,Mobile_Agents_per_100k,0,123.84,1638.27,9,10
+MOZ,Mozambique,Mobile_Transactions_per_1k,0,1567.45,131135.95,9,10
+MOZ,Mozambique,Value_of_Transactions_GDP,0,0.15,126.63,9,10
+MRT,Mauritania,Mobile_Accounts_per_1k,0,39.78,58.59,2,2
+MRT,Mauritania,Mobile_Agents_per_100k,0,3.64,71.8,4,4
+MRT,Mauritania,Mobile_Transactions_per_1k,0,115.16,2967.06,2,2
+MRT,Mauritania,Value_of_Transactions_GDP,0,0.29,9.11,4,4
+MYS,Malaysia,Mobile_Accounts_per_1k,10,0,0,0,0
+MYS,Malaysia,Mobile_Agents_per_100k,10,0,0,0,0
+MYS,Malaysia,Mobile_Transactions_per_1k,10,0,0,0,0
+MYS,Malaysia,Value_of_Transactions_GDP,10,0,0,0,0
+NER,Niger,Mobile_Accounts_per_1k,0,14.06,38.42,9,10
+NER,Niger,Mobile_Agents_per_100k,0,132.25,939.13,9,10
+NER,Niger,Mobile_Transactions_per_1k,0,1002.27,3835.66,9,10
+NER,Niger,Value_of_Transactions_GDP,0,2.13,4.18,9,10
+NGA,Nigeria,Mobile_Accounts_per_1k,0,183.63,284.02,0,3
+NGA,Nigeria,Mobile_Agents_per_100k,0,9.99,17665.93,8,8
+NGA,Nigeria,Mobile_Transactions_per_1k,0,413.82,126325.24,8,10
+NGA,Nigeria,Value_of_Transactions_GDP,0,0.46,73.99,8,10
+PAK,Pakistan,Mobile_Accounts_per_1k,0,46.91,411.48,9,10
+PAK,Pakistan,Mobile_Agents_per_100k,0,226.82,445.38,9,10
+PAK,Pakistan,Mobile_Transactions_per_1k,0,2814.69,34248.56,9,10
+PAK,Pakistan,Value_of_Transactions_GDP,0,6.15,24.47,9,10
+PSE,Palestine,Mobile_Accounts_per_1k,0,82.92,82.92,1,1
+PSE,Palestine,Mobile_Agents_per_100k,0,121.12,121.12,1,1
+PSE,Palestine,Mobile_Transactions_per_1k,0,247.65,247.65,1,1
+PSE,Palestine,Value_of_Transactions_GDP,0,0.09,0.09,1,1
+QAT,Qatar,Mobile_Accounts_per_1k,0,51.59,159.73,6,6
+QAT,Qatar,Mobile_Agents_per_100k,0,1,1.09,3,3
+QAT,Qatar,Mobile_Transactions_per_1k,0,208.15,3305.65,6,6
+QAT,Qatar,Value_of_Transactions_GDP,0,0.09,0.5,6,6
+SAU,Saudi Arabia,Mobile_Accounts_per_1k,10,0,0,0,0
+SAU,Saudi Arabia,Mobile_Agents_per_100k,10,0,0,0,0
+SAU,Saudi Arabia,Mobile_Transactions_per_1k,10,0,0,0,0
+SAU,Saudi Arabia,Value_of_Transactions_GDP,10,0,0,0,0
+SDN,Sudan,Mobile_Accounts_per_1k,0,2.6,179.36,4,4
+SDN,Sudan,Mobile_Agents_per_100k,0,5.9,64.95,4,4
+SDN,Sudan,Mobile_Transactions_per_1k,1,0,398.87,4,4
+SDN,Sudan,Value_of_Transactions_GDP,0,0.01,0.16,4,4
+SEN,Senegal,Mobile_Accounts_per_1k,0,216.05,1562.77,9,10
+SEN,Senegal,Mobile_Agents_per_100k,0,387.02,3720.55,9,10
+SEN,Senegal,Mobile_Transactions_per_1k,0,3368.01,251319.84,9,10
+SEN,Senegal,Value_of_Transactions_GDP,0,2.17,243.18,9,10
+TCD,Chad,Mobile_Accounts_per_1k,0,0.03,24.74,8,8
+TCD,Chad,Mobile_Agents_per_100k,0,24.1,229.71,7,7
+TCD,Chad,Mobile_Transactions_per_1k,0,0.45,37.15,4,4
+TCD,Chad,Value_of_Transactions_GDP,1,0,1.01,5,5
+TGO,Togo,Mobile_Accounts_per_1k,0,106.29,772.34,9,10
+TGO,Togo,Mobile_Agents_per_100k,0,53.61,1058.38,9,10
+TGO,Togo,Mobile_Transactions_per_1k,0,2181.35,67309.64,9,10
+TGO,Togo,Value_of_Transactions_GDP,0,2.98,69.35,9,10
+TUN,Tunisia,Mobile_Accounts_per_1k,10,0,0,0,0
+TUN,Tunisia,Mobile_Agents_per_100k,0,9.59,9.59,1,1
+TUN,Tunisia,Mobile_Transactions_per_1k,0,4.82,552.16,1,3
+TUN,Tunisia,Value_of_Transactions_GDP,8,0,0.84,2,3
+TUR,Türkiye,Mobile_Accounts_per_1k,10,0,0,0,0
+TUR,Türkiye,Mobile_Agents_per_100k,2,0,16.44,8,9
+TUR,Türkiye,Mobile_Transactions_per_1k,0,467.56,4329.21,8,9
+TUR,Türkiye,Value_of_Transactions_GDP,0,0.04,0.16,8,9
+UGA,Uganda,Mobile_Accounts_per_1k,0,656.8,1137.76,6,7
+UGA,Uganda,Mobile_Agents_per_100k,0,561.64,3238.86,9,10
+UGA,Uganda,Mobile_Transactions_per_1k,0,27926.6,169102.81,7,10
+UGA,Uganda,Value_of_Transactions_GDP,0,0.01,90.48,7,10

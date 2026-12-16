@@ -1,0 +1,2 @@
+dce89f60a9aceaf60a7be62b56b6a52e4d47405ee48fe2e2227da60f2a9d51cd  GlobalFindexDatabase2025.csv
+8eb99754e6e18d6831c133cc743d8207cc657baedc3447588a574fd3d935f923  GlobalFindex2025-glossary.xlsx

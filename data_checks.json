@@ -1,0 +1,42 @@
+{
+  "sha256": {
+    "wgidataset_with_sourcedata.xlsx": "2300a7a6bea5d507167513742660a9c1605e2710cfdf56fb85cd65367c23886d",
+    "archive.xlsx": "25a2f9eabb90b0092973392c0b31571aa58b691cc5786292e504b52f693e1eb8",
+    "archive24.xlsx": "fc73c938c6aaecb9de544c8f3dcaf4a4d42ea851c526310eed4be32e8e63984d",
+    "OIC_Master_Data_with_DFI.xlsx": "5ba88f63dedbd0732b01c07902f81c7baf2ed197226bd3fa61e2a1f95be78161",
+    "combined_panel_with_trade_income.csv": "d65f71b004e9ac57aa01d054354e2196e19c710220d5da0541e1099d93ca9bda",
+    "W_primary_2015_2023_available.csv": "0f93aaa12e3600386e1b02c09eca358e7a04928f1daa87381195e9a1cceac530"
+  },
+  "upload_rows": 32403,
+  "archive_rows": 32403,
+  "key_symmetric_diff": 0,
+  "estimate_diffs": 0,
+  "2015": {
+    "Gov_after": 333,
+    "Gov_before": 284,
+    "Gov_2025": 333,
+    "Gov_2024": 17,
+    "rows": 333,
+    "matched_all_6_vs2025": 333,
+    "corr": 0.9999818501495142,
+    "mean": -0.5514414414414415,
+    "sd": 0.48580546737645486,
+    "minimum": -1.47,
+    "maximum": 0.68,
+    "max_rounding_error": 0.00499616666666669
+  },
+  "2017": {
+    "Gov_after": 259,
+    "Gov_before": 218,
+    "Gov_2025": 259,
+    "Gov_2024": 15,
+    "rows": 259,
+    "matched_all_6_vs2025": 259,
+    "corr": 0.9999819906857266,
+    "mean": -0.5527027027027027,
+    "sd": 0.49129439897635235,
+    "minimum": -1.47,
+    "maximum": 0.68,
+    "max_rounding_error": 0.00499616666666669
+  }
+}

@@ -1,0 +1,15 @@
+﻿Country,Year,ISO,indicator,FAS_code,archive_code,study,older,later,zero,pattern,z_archived,weight,raw_contribution,points_vs_pooled_mean_fixed_scale,older_status,later_status,relation
+Jordan,2015,JOR,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,9.12515906475e-05,8.30570578732e-05,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,below_0.005,below_0.005,below_0.005 / below_0.005
+Jordan,2016,JOR,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,0.000699060931326,0.000638321948313,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,below_0.005,below_0.005,below_0.005 / below_0.005
+Sudan,2015,SDN,Mobile_Transactions_per_1k,FA66,FCMTA_NUM,0,4.39431005399e-05,4.42677747068e-05,True,mixed_series,-0.490192126932,0.1908,-0.0935286578186,-2.56188700655,below_0.005,below_0.005,below_0.005 / below_0.005
+Chad,2020,TCD,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,0.00296710309565,0.00212910348339,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,below_0.005,below_0.005,below_0.005 / below_0.005
+Tunisia,2015,TUN,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,,,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,no_numeric,no_numeric,no_numeric / no_numeric
+Tunisia,2016,TUN,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,,,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,no_numeric,no_numeric,no_numeric / no_numeric
+Tunisia,2017,TUN,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,,,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,no_numeric,no_numeric,no_numeric / no_numeric
+Tunisia,2018,TUN,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,,,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,no_numeric,no_numeric,no_numeric / no_numeric
+Tunisia,2019,TUN,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,,,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,no_numeric,no_numeric,no_numeric / no_numeric
+Tunisia,2020,TUN,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,,,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,no_numeric,no_numeric,no_numeric / no_numeric
+Tunisia,2021,TUN,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,,,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,no_numeric,no_numeric,no_numeric / no_numeric
+Tunisia,2022,TUN,Value_of_Transactions_GDP,FA65,FCMTVG_GDP_PT,0,0.00216738419124,0.0021673857571,True,mixed_series,-0.505260315353,0.1791,-0.0904921224798,-2.47871185349,below_0.005,below_0.005,below_0.005 / below_0.005
+Türkiye,2015,TUR,Mobile_Agents_per_100k,FA57,FCMORA_NUM,0,,,True,mixed_series,-0.337781322113,0.0871,-0.0294207531561,-0.805877545891,no_numeric,no_numeric,no_numeric / no_numeric
+Türkiye,2016,TUR,Mobile_Agents_per_100k,FA57,FCMORA_NUM,0,0.00500027668198,0.00495015033607,True,mixed_series,-0.337781322113,0.0871,-0.0294207531561,-0.805877545891,positive_review,below_0.005,positive_review / below_0.005

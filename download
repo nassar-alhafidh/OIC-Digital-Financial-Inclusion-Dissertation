@@ -1,0 +1,2 @@
+# Preserve the release bytes on all platforms for SHA-256 validation.
+* -text

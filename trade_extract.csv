@@ -1,0 +1,260 @@
+Country,Year,Trade_Op_pct
+Albania,2017,76.7874
+Albania,2018,75.6941
+Albania,2019,75.3821
+Albania,2020,60.1082
+Albania,2021,75.4055
+Albania,2022,84.777
+Albania,2023,75.6563
+Algeria,2017,52.8906
+Algeria,2018,54.4998
+Algeria,2019,48.7495
+Algeria,2020,38.3072
+Algeria,2021,45.3905
+Algeria,2022,52.3787
+Algeria,2023,46.2201
+Bahrain,2017,149.6231
+Bahrain,2018,148.9715
+Bahrain,2019,144.9786
+Bahrain,2020,137.9101
+Bahrain,2021,145.4526
+Bahrain,2022,161.4285
+Bahrain,2023,146.4716
+Bangladesh,2017,29.2155
+Bangladesh,2018,30.6558
+Bangladesh,2019,28.5273
+Bangladesh,2020,25.1054
+Bangladesh,2021,25.7516
+Bangladesh,2022,31.9546
+Bangladesh,2023,26.1159
+Benin,2017,59.8458
+Benin,2018,59.7214
+Benin,2019,55.4542
+Benin,2020,53.1558
+Benin,2021,55.0747
+Benin,2022,59.5082
+Benin,2023,53.0784
+Burkina Faso,2017,59.3496
+Burkina Faso,2018,58.115
+Burkina Faso,2019,53.4883
+Burkina Faso,2020,56.4674
+Burkina Faso,2021,54.4533
+Burkina Faso,2022,55.3582
+Burkina Faso,2023,
+Cameroon,2017,34.6974
+Cameroon,2018,34.7865
+Cameroon,2019,35.8452
+Cameroon,2020,30.9329
+Cameroon,2021,32.253
+Cameroon,2022,35.253
+Cameroon,2023,
+Chad,2017,44.1166
+Chad,2018,47.9265
+Chad,2019,47.4571
+Chad,2020,43.1492
+Chad,2021,43.1097
+Chad,2022,43.3465
+Chad,2023,42.1009
+Comoros,2017,38.0772
+Comoros,2018,38.0415
+Comoros,2019,34.1481
+Comoros,2020,30.344
+Comoros,2021,31.0664
+Comoros,2022,38.0264
+Comoros,2023,
+Cote d'Ivoire,2017,48.0673
+Cote d'Ivoire,2018,44.8217
+Cote d'Ivoire,2019,44.1504
+Cote d'Ivoire,2020,43.8341
+Cote d'Ivoire,2021,44.757
+Cote d'Ivoire,2022,46.3308
+Cote d'Ivoire,2023,43.6068
+Djibouti,2017,266.3079
+Djibouti,2018,298.1561
+Djibouti,2019,265.5136
+Djibouti,2020,237.9575
+Djibouti,2021,266.2736
+Djibouti,2022,
+Djibouti,2023,
+Egypt,2017,52.8876
+Egypt,2018,55.2285
+Egypt,2019,42.8276
+Egypt,2020,30.5694
+Egypt,2021,32.5312
+Egypt,2022,36.2162
+Egypt,2023,32.2479
+Gambia,2017,44.7171
+Gambia,2018,46.0619
+Gambia,2019,44.4079
+Gambia,2020,45.4199
+Gambia,2021,44.1837
+Gambia,2022,42.9231
+Gambia,2023,
+Guinea,2017,81.6508
+Guinea,2018,66.8647
+Guinea,2019,54.9126
+Guinea,2020,75.3344
+Guinea,2021,76.8122
+Guinea,2022,
+Guinea,2023,
+Guinea-Bissau,2017,43.1259
+Guinea-Bissau,2018,41.7051
+Guinea-Bissau,2019,34.6186
+Guinea-Bissau,2020,33.6264
+Guinea-Bissau,2021,35.8368
+Guinea-Bissau,2022,33.567
+Guinea-Bissau,2023,37.8282
+Guyana,2017,101.4445
+Guyana,2018,107.0375
+Guyana,2019,119.5398
+Guyana,2020,126.3396
+Guyana,2021,172.9377
+Guyana,2022,
+Guyana,2023,
+Indonesia,2017,39.4678
+Indonesia,2018,43.0039
+Indonesia,2019,37.3377
+Indonesia,2020,33.1507
+Indonesia,2021,40.2319
+Indonesia,2022,44.5028
+Indonesia,2023,41.7132
+Iraq,2017,68.6184
+Iraq,2018,76.5165
+Iraq,2019,71.7454
+Iraq,2020,61.1274
+Iraq,2021,69.2131
+Iraq,2022,74.227
+Iraq,2023,68.0468
+Jordan,2017,93.91
+Jordan,2018,94.6293
+Jordan,2019,89.2818
+Jordan,2020,77.2024
+Jordan,2021,88.3582
+Jordan,2022,97.4323
+Jordan,2023,91.1378
+Malaysia,2017,131.2982
+Malaysia,2018,130.0163
+Malaysia,2019,122.9556
+Malaysia,2020,117.135
+Malaysia,2021,130.407
+Malaysia,2022,143.0805
+Malaysia,2023,130.7303
+Maldives,2017,143.7744
+Maldives,2018,147.1685
+Maldives,2019,142.4578
+Maldives,2020,114.3644
+Maldives,2021,142.8443
+Maldives,2022,155.086
+Maldives,2023,
+Mali,2017,57.062
+Mali,2018,54.0205
+Mali,2019,52.4172
+Mali,2020,57.7773
+Mali,2021,56.5912
+Mali,2022,59.988
+Mali,2023,
+Mauritania,2017,75.3117
+Mauritania,2018,78.4357
+Mauritania,2019,76.1264
+Mauritania,2020,73.1953
+Mauritania,2021,76.7326
+Mauritania,2022,76.3262
+Mauritania,2023,70.3807
+Morocco,2017,82.5074
+Morocco,2018,85.34
+Morocco,2019,84.1593
+Morocco,2020,74.5828
+Morocco,2021,86.0827
+Morocco,2022,102.5085
+Morocco,2023,96.657
+Mozambique,2017,88.0817
+Mozambique,2018,108.0673
+Mozambique,2019,100.8654
+Mozambique,2020,88.6656
+Mozambique,2021,92.2036
+Mozambique,2022,119.554
+Mozambique,2023,96.8851
+Niger,2017,32.8105
+Niger,2018,33.2657
+Niger,2019,33.2458
+Niger,2020,29.8248
+Niger,2021,28.7307
+Niger,2022,30.5694
+Niger,2023,28.1633
+Nigeria,2017,24.3664
+Nigeria,2018,29.1397
+Nigeria,2019,28.3759
+Nigeria,2020,21.0543
+Nigeria,2021,23.3283
+Nigeria,2022,27.6749
+Nigeria,2023,
+Pakistan,2017,27.2797
+Pakistan,2018,30.2222
+Pakistan,2019,30.2882
+Pakistan,2020,27.3406
+Pakistan,2021,30.2319
+Pakistan,2022,32.6109
+Pakistan,2023,33.9189
+Palestine,2017,67.7554
+Palestine,2018,69.219
+Palestine,2019,66.0853
+Palestine,2020,60.1002
+Palestine,2021,67.4339
+Palestine,2022,71.9472
+Palestine,2023,69.4187
+Qatar,2017,91.0772
+Qatar,2018,96.3472
+Qatar,2019,92.6565
+Qatar,2020,87.0544
+Qatar,2021,98.6617
+Qatar,2022,103.535
+Qatar,2023,98.683
+Saudi Arabia,2017,60.5284
+Saudi Arabia,2018,65.6596
+Saudi Arabia,2019,61.3406
+Saudi Arabia,2020,52.8394
+Saudi Arabia,2021,60.4042
+Saudi Arabia,2022,69.601
+Saudi Arabia,2023,61.2638
+Senegal,2017,59.9839
+Senegal,2018,61.439
+Senegal,2019,56.6346
+Senegal,2020,52.1287
+Senegal,2021,57.1991
+Senegal,2022,62.7752
+Senegal,2023,53.6429
+Togo,2017,92.4277
+Togo,2018,85.1203
+Togo,2019,76.5413
+Togo,2020,66.1965
+Togo,2021,83.0827
+Togo,2022,106.8732
+Togo,2023,
+Tunisia,2017,99.6385
+Tunisia,2018,105.772
+Tunisia,2019,104.9972
+Tunisia,2020,85.3403
+Tunisia,2021,98.0538
+Tunisia,2022,114.7744
+Tunisia,2023,106.6669
+Türkiye,2017,60.4132
+Türkiye,2018,70.3662
+Türkiye,2019,72.3361
+Türkiye,2020,68.3242
+Türkiye,2021,85.367
+Türkiye,2022,89.2612
+Türkiye,2023,79.1678
+Uganda,2017,36.3218
+Uganda,2018,38.309
+Uganda,2019,37.6083
+Uganda,2020,38.2871
+Uganda,2021,41.517
+Uganda,2022,46.8587
+Uganda,2023,
+United Arab Emirates,2017,171.9318
+United Arab Emirates,2018,166.7588
+United Arab Emirates,2019,162.776
+United Arab Emirates,2020,151.7857
+United Arab Emirates,2021,158.4239
+United Arab Emirates,2022,175.76
+United Arab Emirates,2023,

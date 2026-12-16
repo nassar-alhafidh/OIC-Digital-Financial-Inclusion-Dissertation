@@ -1,0 +1,23 @@
+﻿Country,Year,ISO,indicator,final_value,zero,zero_all_10_years,comparison_series,comparison_value,comparison_status,gap_in_comparison,gap_length,previous_available,next_available,linear_candidate,available_mean_candidate,linear_matches,carry_forward_matches,carry_back_matches,mean_matches,same_as_previous_final_year,historical_treatment
+Afghanistan,2020,AFG,ATMs_per_100k,1.79,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,5,1.78771132217,,,1.40832188546,,True,,False,True,unverified
+Afghanistan,2021,AFG,ATMs_per_100k,1.79,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,5,1.78771132217,,,1.40832188546,,True,,False,True,unverified
+Afghanistan,2022,AFG,ATMs_per_100k,1.79,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,5,1.78771132217,,,1.40832188546,,True,,False,True,unverified
+Afghanistan,2023,AFG,ATMs_per_100k,1.79,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,5,1.78771132217,,,1.40832188546,,True,,False,True,unverified
+Afghanistan,2024,AFG,ATMs_per_100k,1.79,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,5,1.78771132217,,,1.40832188546,,True,,False,True,unverified
+Cameroon,2021,CMR,ATMs_per_100k,5.15,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,4,5.14621970653,,,4.60421992522,,True,,False,True,unverified
+Cameroon,2022,CMR,ATMs_per_100k,5.15,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,4,5.14621970653,,,4.60421992522,,True,,False,True,unverified
+Cameroon,2023,CMR,ATMs_per_100k,5.15,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,4,5.14621970653,,,4.60421992522,,True,,False,True,unverified
+Cameroon,2024,CMR,ATMs_per_100k,5.15,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,4,5.14621970653,,,4.60421992522,,True,,False,True,unverified
+Chad,2023,TCD,ATMs_per_100k,1.7,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,2,1.69983701139,,,1.3830080154,,True,,False,True,unverified
+Chad,2024,TCD,ATMs_per_100k,1.7,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,2,1.69983701139,,,1.3830080154,,True,,False,True,unverified
+Iraq,2024,IRQ,ATMs_per_100k,14.18,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,1,14.1806924212,,,5.30461185741,,True,,False,True,unverified
+Libya,2023,LBY,ATMs_per_100k,16.11,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,2,16.1106585367,,,8.01132205678,,True,,False,True,unverified
+Libya,2024,LBY,ATMs_per_100k,16.11,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,2,16.1106585367,,,8.01132205678,,True,,False,True,unverified
+Qatar,2024,QAT,ATMs_per_100k,63.42,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,1,63.4163529872,,,61.3298375059,,True,,False,True,unverified
+Sudan,2019,SDN,ATMs_per_100k,6.22,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,6,6.22237117099,,,5.33724694378,,True,,False,True,unverified
+Sudan,2020,SDN,ATMs_per_100k,6.22,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,6,6.22237117099,,,5.33724694378,,True,,False,True,unverified
+Sudan,2021,SDN,ATMs_per_100k,6.22,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,6,6.22237117099,,,5.33724694378,,True,,False,True,unverified
+Sudan,2022,SDN,ATMs_per_100k,6.22,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,6,6.22237117099,,,5.33724694378,,True,,False,True,unverified
+Sudan,2023,SDN,ATMs_per_100k,6.22,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,6,6.22237117099,,,5.33724694378,,True,,False,True,unverified
+Sudan,2024,SDN,ATMs_per_100k,6.22,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,6,6.22237117099,,,5.33724694378,,True,,False,True,unverified
+United Arab Emirates,2024,ARE,ATMs_per_100k,53.06,False,False,FB.ATM.TOTL.P5,,positive_vs_blank,trailing,1,53.0623315935,,,62.3988671699,,True,,False,True,unverified

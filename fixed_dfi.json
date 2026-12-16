@@ -1,0 +1,26 @@
+{
+  "input_sha256": "f56fe90e3c59e1290012f43103b0c77cbb193b83434fea480ffb2d7305593204",
+  "retained": [
+    3.158475937907442,
+    1.360180361280157
+  ],
+  "variance_fraction": 0.7512266097399382,
+  "weights": {
+    "Mobile_Agents_per_100k": 0.08709340212015375,
+    "ATMs_per_100k": 0.1910427294563206,
+    "Internet_Penetration": 0.19249047489733837,
+    "Mobile_Accounts_per_1k": 0.15943719507817072,
+    "Mobile_Transactions_per_1k": 0.19083096734619362,
+    "Value_of_Transactions_GDP": 0.179105231101823
+  },
+  "checks": {
+    "archived": {
+      "N": 400,
+      "max_abs_difference": 4.9684700798025005e-11
+    },
+    "DFI_Index": {
+      "N": 259,
+      "max_abs_difference": 4.263256414560601e-14
+    }
+  }
+}

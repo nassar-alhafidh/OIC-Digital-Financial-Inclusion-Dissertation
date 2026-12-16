@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+rebuilt-figures/
+*.xlsx
+*.jpeg
+*.pdf
+AUTHOR_ONLY/
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "scope": "Uses printed eigenvalues and loadings, archived weights and score pairs. No new PCA fit.",
+  "column_sums_squared_loadings": [
+    "3.157827",
+    "1.360686"
+  ],
+  "largest_absolute_difference_eq3": "0.045270570289525809785541804730909276",
+  "largest_absolute_difference_eq14": "0.000188088171317716942247748455399850",
+  "sum_weights_as_displayed": "0.9999",
+  "archived_variance_fraction": "0.75122660974",
+  "countries": 40,
+  "period": "2015-2024",
+  "observations": 400,
+  "tolerance_index_points": "1E-9",
+  "max_difference_logged_in_archive": "1.42108547152E-14",
+  "max_difference_exported_score_pairs": "0E-12",
+  "max_difference_rescaling_exported_raw": "1.546629326613433583284071E-10",
+  "pass_count": 400
+}

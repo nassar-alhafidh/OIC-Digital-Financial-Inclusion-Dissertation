@@ -1,0 +1,103 @@
+Economy,ISO3,Indicator,2015,2016,2017,2018,2019,2020,2021,2022,2023
+Azerbaijan,AZE,Internet_years,1,1,1,1,1,1,1,1,1
+Azerbaijan,AZE,ATM_years,1,1,1,1,1,1,1,1,1
+Azerbaijan,AZE,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Azerbaijan,AZE,Active_account_years,0,0,0,0,0,0,0,0,0
+Azerbaijan,AZE,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Azerbaijan,AZE,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Brunei Darussalam,BRN,Internet_years,1,1,1,1,1,1,1,1,1
+Brunei Darussalam,BRN,ATM_years,1,1,1,1,1,1,1,0,0
+Brunei Darussalam,BRN,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Brunei Darussalam,BRN,Active_account_years,0,0,0,0,0,0,0,0,0
+Brunei Darussalam,BRN,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Brunei Darussalam,BRN,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Gabon,GAB,Internet_years,1,1,1,1,1,1,1,1,1
+Gabon,GAB,ATM_years,0,0,0,0,0,0,0,0,0
+Gabon,GAB,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Gabon,GAB,Active_account_years,0,0,0,0,0,0,0,0,0
+Gabon,GAB,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Gabon,GAB,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Iran,IRN,Internet_years,1,1,1,1,1,1,1,1,1
+Iran,IRN,ATM_years,1,1,1,1,0,0,0,0,0
+Iran,IRN,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Iran,IRN,Active_account_years,0,0,0,0,0,0,0,0,0
+Iran,IRN,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Iran,IRN,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Kazakhstan,KAZ,Internet_years,1,1,1,1,1,1,1,1,1
+Kazakhstan,KAZ,ATM_years,1,1,1,1,1,1,1,1,0
+Kazakhstan,KAZ,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Kazakhstan,KAZ,Active_account_years,0,0,0,0,0,0,0,0,0
+Kazakhstan,KAZ,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Kazakhstan,KAZ,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Kyrgyzstan,KGZ,Internet_years,1,1,1,1,1,1,1,1,1
+Kyrgyzstan,KGZ,ATM_years,1,1,1,1,1,1,1,1,1
+Kyrgyzstan,KGZ,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Kyrgyzstan,KGZ,Active_account_years,0,0,0,0,0,0,0,0,0
+Kyrgyzstan,KGZ,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Kyrgyzstan,KGZ,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Kuwait,KWT,Internet_years,1,1,1,1,1,1,1,1,1
+Kuwait,KWT,ATM_years,1,1,1,1,1,1,1,1,1
+Kuwait,KWT,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Kuwait,KWT,Active_account_years,0,0,0,0,0,0,0,0,0
+Kuwait,KWT,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Kuwait,KWT,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Lebanon,LBN,Internet_years,1,1,1,1,1,1,1,1,1
+Lebanon,LBN,ATM_years,1,1,1,1,1,1,1,1,1
+Lebanon,LBN,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Lebanon,LBN,Active_account_years,0,0,0,0,0,0,0,0,0
+Lebanon,LBN,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Lebanon,LBN,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Oman,OMN,Internet_years,1,1,1,1,1,1,1,1,1
+Oman,OMN,ATM_years,1,1,1,1,1,1,1,1,0
+Oman,OMN,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Oman,OMN,Active_account_years,0,0,0,0,0,0,0,0,0
+Oman,OMN,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Oman,OMN,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Sierra Leone,SLE,Internet_years,1,1,1,1,1,1,1,1,1
+Sierra Leone,SLE,ATM_years,0,0,0,0,0,0,0,1,1
+Sierra Leone,SLE,Registered_agent_years,0,0,0,0,0,0,0,1,1
+Sierra Leone,SLE,Active_account_years,0,0,0,0,0,0,0,1,1
+Sierra Leone,SLE,Transaction_count_years,0,0,0,0,0,0,0,1,1
+Sierra Leone,SLE,Transaction_value_years,0,0,0,0,0,0,0,1,1
+Somalia,SOM,Internet_years,1,1,1,0,0,1,0,1,0
+Somalia,SOM,ATM_years,0,0,0,0,0,0,0,0,0
+Somalia,SOM,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Somalia,SOM,Active_account_years,0,0,0,0,0,0,0,0,0
+Somalia,SOM,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Somalia,SOM,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Suriname,SUR,Internet_years,1,1,1,1,1,1,1,1,1
+Suriname,SUR,ATM_years,1,1,1,1,1,1,1,1,1
+Suriname,SUR,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Suriname,SUR,Active_account_years,0,0,0,0,0,0,0,0,0
+Suriname,SUR,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Suriname,SUR,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Syria,SYR,Internet_years,1,1,1,1,1,0,0,0,0
+Syria,SYR,ATM_years,0,0,0,0,0,0,0,0,0
+Syria,SYR,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Syria,SYR,Active_account_years,0,0,0,0,0,0,0,0,0
+Syria,SYR,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Syria,SYR,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Tajikistan,TJK,Internet_years,1,1,1,0,0,1,1,1,1
+Tajikistan,TJK,ATM_years,1,1,1,1,1,1,1,1,0
+Tajikistan,TJK,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Tajikistan,TJK,Active_account_years,0,0,0,0,0,0,0,0,0
+Tajikistan,TJK,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Tajikistan,TJK,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Turkmenistan,TKM,Internet_years,1,1,1,0,0,0,0,0,0
+Turkmenistan,TKM,ATM_years,0,0,0,0,0,0,0,0,0
+Turkmenistan,TKM,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Turkmenistan,TKM,Active_account_years,0,0,0,0,0,0,0,0,0
+Turkmenistan,TKM,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Turkmenistan,TKM,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Uzbekistan,UZB,Internet_years,1,1,1,1,1,1,1,1,1
+Uzbekistan,UZB,ATM_years,1,1,1,1,1,1,1,1,1
+Uzbekistan,UZB,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Uzbekistan,UZB,Active_account_years,0,0,0,0,0,0,0,0,0
+Uzbekistan,UZB,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Uzbekistan,UZB,Transaction_value_years,0,0,0,0,0,0,0,0,0
+Yemen,YEM,Internet_years,1,1,1,0,0,1,0,0,0
+Yemen,YEM,ATM_years,1,0,0,0,0,0,0,0,0
+Yemen,YEM,Registered_agent_years,0,0,0,0,0,0,0,0,0
+Yemen,YEM,Active_account_years,0,0,0,0,0,0,0,0,0
+Yemen,YEM,Transaction_count_years,0,0,0,0,0,0,0,0,0
+Yemen,YEM,Transaction_value_years,0,0,0,0,0,0,0,0,0
